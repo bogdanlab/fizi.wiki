@@ -1,3 +1,3 @@
 Welcome to the FIZI wiki!
 
-Installation
+This wiki outlines how to install pyfizi and its executable software, fizi. 
